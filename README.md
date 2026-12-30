@@ -1,21 +1,21 @@
-# Hey, I'm Dpndra 👋
+# Hi, I'm Dpndra 👋
 
-Cybersecurity student. I break things (legally) and occasionally fix them.
+I study cybersecurity, so half my job is finding problems and the other half is politely saying *"told you so."*
 
-I build security tools, CTF challenges and the odd web app. I use AI as part of how I work, so I pick up new tech fast and my range of skills is wide. Suspiciously wide.
+My actual superpower: I imagine something way beyond my skill level, then use AI to actually pull it off, and take full credit for all of it. So far it's given me security tools, my own hacking challenges (a thing that catches hackers, an encrypted chat nobody can read, web puzzles with scary names like SSRF and IDOR), and a few websites built purely on confidence.
 
----
+### 🧍 Life skills, since GitHub is basically a flex competition
+- 🍳 I cook for myself. Nobody's been hospitalized yet.
+- 🧺 I do my own laundry. Willingly.
+- 🥶 I bathe in winter. With actual water. Be impressed.
+- 🏃 I'll run a marathon if one shows up. Finishing it is a separate legal matter.
+- ⚽ I play football. Badly, but with confidence.
+- 📚 I read books on all sorts of things and google every big word after one sentence, so really I'm reading two things at once.
 
-### 🧰 Things I can actually do
-
-- 🔐 Build security tools — a Mini-SIEM with a rule engine, an encrypted chat system, steganography and password-auditing tools
-- 🕵️ Design my own CTF challenges (SSRF, IDOR, JWT, OSINT)
-- 🌐 Full-stack web apps — React, Node.js, MySQL, Next.js
-- 🎧 Survived as **L1 Support at CG Internet** — solving problems by talking to customers, which is just debugging where the bug talks back
-- 🍳 Cook for myself (no hospital visits yet), 🧺 do my own laundry, 🥶 and bathe in winter — with actual water
-- 🏃 Will join a marathon if you find one. Finishing it is a separate conversation.
-- ⚽ Play football. Not well. But I play.
-- 📚 Read books on all sorts of things — understand half, and the other half sends me googling every big English word one sentence at a time
+### 💬 My unofficial testimonials
+> "How did you even do that?" — *(imagination + AI, obviously)*
+>
+> "Why is the WiFi down?" — *(not my department anymore, ask 2022 me, L1 support at CG Internet)*
 
 ### 🛠️ Tech I reach for
 
@@ -30,22 +30,24 @@ I build security tools, CTF challenges and the odd web app. I use AI as part of 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 
-### 📌 A few projects I'm proud of
+### 📌 Stuff I've actually built
 
 | Project | What it is |
 |---|---|
-| [Mini-SIEM](https://github.com/dpndrakrke/Mini-SIEM-with-rule-engine-and-GUI) | Log analyzer that detects SSH brute-force, password spray and dodgy sudo use, with a GUI |
-| [Secure Chat System](https://github.com/dpndrakrke/Secure-Chat-System-) | TLS + AES-GCM encrypted chat, server and GUI client |
-| [Nepal Heritage Explorer](https://github.com/dpndrakrke/Nepal-Heritage-Explorer) | Full-stack app for exploring Nepal's heritage sites |
+| [Mini-SIEM](https://github.com/dpndrakrke/Mini-SIEM-with-rule-engine-and-GUI) | Catches SSH brute-force, password spray and dodgy sudo use, with a GUI |
+| [Secure Chat System](https://github.com/dpndrakrke/Secure-Chat-System-) | TLS + AES-GCM encrypted chat nobody can read |
+| [Nepal Heritage Explorer](https://github.com/dpndrakrke/Nepal-Heritage-Explorer) | Full-stack app for Nepal's heritage sites |
 | [CloudNotes CTF](https://github.com/dpndrakrke/cloudnotes-ctf) | A web CTF I built chaining SSRF + IDOR |
 
 ---
+
+I don't promise much, but what I start, I finish. Usually. Eventually. Before the deadline panics me.
 
 ### 📫 Find me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dpndrakrke/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white)](https://portfolio-six-mu-tyc5demju3.vercel.app)
 
-I don't promise much, but what I start, I finish — usually before the deadline starts panicking.
+> I own the domain **askarkidipendra.com.np** and everything. Have I connected the portfolio to it yet? No. For reasons. Glorious, mysterious reasons. One day.
 
-
+*If you scrolled this far, honestly, respect.* 👋
