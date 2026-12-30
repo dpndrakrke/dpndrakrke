@@ -15,6 +15,7 @@ I build security tools, CTF challenges and the odd web app. I use AI as part of 
 - 🍳 Cook for myself (no hospital visits yet), 🧺 do my own laundry, 🥶 and bathe in winter — with actual water
 - 🏃 Will join a marathon if you find one. Finishing it is a separate conversation.
 - ⚽ Play football. Not well. But I play.
+- 📚 Read books on all sorts of things — understand half, and the other half sends me googling every big English word one sentence at a time
 
 ### 🛠️ Tech I reach for
 
