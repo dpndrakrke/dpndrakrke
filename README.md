@@ -1,8 +1,8 @@
 # Hi, I'm Dpndra 👋
 
-I study cybersecurity, so half my job is finding problems and the other half is politely saying *"told you so."*
+I study cybersecurity, so half my job is finding problems and the other half is politely saying *"told you so."* My actual superpower: I imagine something way beyond my skill level, then use AI to actually pull it off, and take full credit for all of it. So far it's given me security tools, my own hacking challenges (a thing that catches hackers, an encrypted chat nobody can read, web puzzles with scary names like SSRF and IDOR), and a few websites built purely on confidence.
 
-My actual superpower: I imagine something way beyond my skill level, then use AI to actually pull it off, and take full credit for all of it. So far it's given me security tools, my own hacking challenges (a thing that catches hackers, an encrypted chat nobody can read, web puzzles with scary names like SSRF and IDOR), and a few websites built purely on confidence.
+Once worked at CG Internet doing tech support, aka professionally staying calm while people yelled about their internet. 10/10 patience training.
 
 ### 🧍 Life skills, since GitHub is basically a flex competition
 - 🍳 I cook for myself. Nobody's been hospitalized yet.
@@ -15,7 +15,7 @@ My actual superpower: I imagine something way beyond my skill level, then use AI
 ### 💬 My unofficial testimonials
 > "How did you even do that?" — *(imagination + AI, obviously)*
 >
-> "Why is the WiFi down?" — *(not my department anymore, ask 2022 me, L1 support at CG Internet)*
+> "Why is the WiFi down?" — *(genuinely not my department anymore)*
 
 ### 🛠️ Tech I reach for
 
