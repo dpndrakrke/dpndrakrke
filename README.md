@@ -48,4 +48,4 @@ I build security tools, CTF challenges and the odd web app. I use AI as part of 
 
 I don't promise much, but what I start, I finish — usually before the deadline starts panicking.
 
-*Open to internships and junior roles in security or development.*
+
